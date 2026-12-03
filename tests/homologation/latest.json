@@ -1,15 +1,14 @@
 {
-  "version": "1.0.0-rc.10",
-  "notes": "ï»¿QualityHub 1.0.0-rc.10 â€” HomologaÃ§Ã£o\n\n- CabeÃ§alho do ROT com logo NTT DATA, texto reposicionado e divisÃ³ria Ãºnica; logo SulAmÃ©rica removido tambÃ©m do HTML exportado.\n- DistribuiÃ§Ã£o pelo BAT com preparaÃ§Ã£o inicial e atualizaÃ§Ã£o pela tela, preservando dados e autorizaÃ§Ã£o individual.\n- Desktop mantÃ©m seu instalador e atualizador prÃ³prios. Modos locais de teste permanecem disponÃ­veis.\n\nCandidata de homologaÃ§Ã£o. Preserve instalaÃ§Ãµes, dados e autorizaÃ§Ãµes existentes; nÃ£o desinstale para atualizar.\n",
+  "version": "1.0.0-rc.11",
+  "notes": "QualityHub 1.0.0-rc.11 - Homologacao\n\n- O relatorio operacional de QA agora permite escolher, em uma lista simples, quais secoes e cards aparecem na previa e no HTML exportado.\n- Indicadores podem ser exibidos por conjunto de Cenarios ou Bugs, mantendo a ordem fixa do relatorio.\n- O layout redistribui os cards restantes ao ocultar itens e preserva o alinhamento entre Insights e Visao geral da sprint.\n- O menu Composicao abre abaixo do botao e fecha ao clicar fora ou pressionar Esc.\n\nCandidata de homologacao. Preserve a instalacao, os dados e a autorizacao existentes durante a atualizacao.\n",
   "platforms": {
     "windows-x86_64": {
       "format": "qualityhub-update-v1",
-      "version": "1.0.0-rc.10",
-      "sha256": "0d5d69c0271d224a2929153b76a229f9a44e77d3b4c6a96a7e1dd45f8d22aa17",
-      "size": 23994894,
-      "url": "https://github.com/leokowales/quality-hub-distribution/releases/download/v1.0.0-rc.10/QualityHub-1.0.0-rc.10-windows-x64-setup.exe",
-      "signature": "7YYYR8T6fLz1YdhjF4TUwz4lXoBy/KdSzGt5MCO2Vt9ae7B61+zaxm2wLTpGc8ySy38wcEGuE44DWbtiJj2jDA=="
+      "version": "1.0.0-rc.11",
+      "sha256": "97ef73cb162c381496a29484fa5d956a18db8d2cb3ac527cccfe34de8aa321d6",
+      "size": 23998697,
+      "url": "https://github.com/leokowales/quality-hub-distribution/releases/download/v1.0.0-rc.11/QualityHub-1.0.0-rc.11-windows-x64-setup.exe",
+      "signature": "6OxHjR3oyVqLE05NROa+WpChLnWHGvVAudWzFCGc2VSB6ZMYycruP9USfdAvW7ABj8AeuXVB+GdrI3+XJ4wTAQ=="
     }
   }
 }
-
