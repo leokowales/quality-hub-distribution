@@ -1,14 +1,14 @@
 {
-  "version": "1.0.0-rc.11",
-  "notes": "QualityHub 1.0.0-rc.11 - Homologacao\n\n- O relatorio operacional de QA agora permite escolher, em uma lista simples, quais secoes e cards aparecem na previa e no HTML exportado.\n- Indicadores podem ser exibidos por conjunto de Cenarios ou Bugs, mantendo a ordem fixa do relatorio.\n- O layout redistribui os cards restantes ao ocultar itens e preserva o alinhamento entre Insights e Visao geral da sprint.\n- O menu Composicao abre abaixo do botao e fecha ao clicar fora ou pressionar Esc.\n\nCandidata de homologacao. Preserve a instalacao, os dados e a autorizacao existentes durante a atualizacao.\n",
+  "version": "1.0.0-rc.12",
+  "notes": "QualityHub 1.0.0-rc.12 - Homologacao\n\n- Nova experiencia gerencial com cockpit, evolucao, defeitos, detalhamento e relatorio consolidado.\n- Acompanhamentos e indicadores agora respeitam o cliente selecionado e preservam a separacao dos dados.\n- Gestores podem cadastrar clientes, consultar hierarquias reais e acompanhar demandas e times no mesmo fluxo.\n- Novo perfil de integracao permite revisar e salvar os campos usados nas consultas ao Jira.\n- Melhorias de sessao, autorizacao, navegacao, acessibilidade e mensagens de indisponibilidade.\n\nCandidata de homologacao. Preserve a instalacao, os dados e a autorizacao existentes durante a atualizacao.\n",
   "platforms": {
     "windows-x86_64": {
       "format": "qualityhub-update-v1",
-      "version": "1.0.0-rc.11",
-      "sha256": "97ef73cb162c381496a29484fa5d956a18db8d2cb3ac527cccfe34de8aa321d6",
-      "size": 23998697,
-      "url": "https://github.com/leokowales/quality-hub-distribution/releases/download/v1.0.0-rc.11/QualityHub-1.0.0-rc.11-windows-x64-setup.exe",
-      "signature": "6OxHjR3oyVqLE05NROa+WpChLnWHGvVAudWzFCGc2VSB6ZMYycruP9USfdAvW7ABj8AeuXVB+GdrI3+XJ4wTAQ=="
+      "version": "1.0.0-rc.12",
+      "sha256": "51bff1a43edbc0073a1ceb3f7d0cb87b50d8fece41e5b9e2ee9a1c41e01fba35",
+      "size": 24143286,
+      "url": "https://github.com/leokowales/quality-hub-distribution/releases/download/v1.0.0-rc.12/QualityHub-1.0.0-rc.12-windows-x64-setup.exe",
+      "signature": "Fvk+pY++WdfJ32MwOtIWIPlyg8NdcR707WcrZzN11BCYgKW4ChDakPpHl0x6TARvh0xYXNHg4lTiN6A8O8+lCg=="
     }
   }
 }
