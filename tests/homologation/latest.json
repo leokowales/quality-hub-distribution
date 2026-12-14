@@ -1,14 +1,14 @@
 {
-  "version": "1.0.0-rc.12",
-  "notes": "QualityHub 1.0.0-rc.12 - Homologacao\n\n- Nova experiencia gerencial com cockpit, evolucao, defeitos, detalhamento e relatorio consolidado.\n- Acompanhamentos e indicadores agora respeitam o cliente selecionado e preservam a separacao dos dados.\n- Gestores podem cadastrar clientes, consultar hierarquias reais e acompanhar demandas e times no mesmo fluxo.\n- Novo perfil de integracao permite revisar e salvar os campos usados nas consultas ao Jira.\n- Melhorias de sessao, autorizacao, navegacao, acessibilidade e mensagens de indisponibilidade.\n\nCandidata de homologacao. Preserve a instalacao, os dados e a autorizacao existentes durante a atualizacao.\n",
+  "version": "1.0.0-rc.13",
+  "notes": "## Novidades da RC13\n\n- Relatorio Gerencial de Qualidade renovado, com leitura executiva mais compacta e consistente.\n- Nova organizacao visual dos indicadores, evolucao, defeitos, pontos de atencao e governanca.\n- Tabela de acompanhamento por time alinhada ao padrao visual do QualityHub, com filtros e rolagem aprimorados.\n- Registros gerenciais com cadastro, edicao, historico, impacto, decisao solicitada, responsavel e prazo.\n- Melhorias de legibilidade e responsividade para diferentes dimensoes de tela.\n",
   "platforms": {
     "windows-x86_64": {
       "format": "qualityhub-update-v1",
-      "version": "1.0.0-rc.12",
-      "sha256": "51bff1a43edbc0073a1ceb3f7d0cb87b50d8fece41e5b9e2ee9a1c41e01fba35",
-      "size": 24143286,
-      "url": "https://github.com/leokowales/quality-hub-distribution/releases/download/v1.0.0-rc.12/QualityHub-1.0.0-rc.12-windows-x64-setup.exe",
-      "signature": "Fvk+pY++WdfJ32MwOtIWIPlyg8NdcR707WcrZzN11BCYgKW4ChDakPpHl0x6TARvh0xYXNHg4lTiN6A8O8+lCg=="
+      "version": "1.0.0-rc.13",
+      "sha256": "3ea8517aa9f422cee9c58dfaa043a00fc73b943a8e560890cf342b55f0270008",
+      "size": 25017260,
+      "url": "https://github.com/leokowales/quality-hub-distribution/releases/download/v1.0.0-rc.13/QualityHub-1.0.0-rc.13-windows-x64-setup.exe",
+      "signature": "1cCmLSg1uW/yPNwYoiCg1j1V5Kg615RoCf63G5WicAtC7CmAjk0lSNIthgSrxglvghlb2JA9DUqacgSBBzMcCw=="
     }
   }
 }
